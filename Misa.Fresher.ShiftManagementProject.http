@@ -1,0 +1,6 @@
+@Misa.Fresher.ShiftManagementProject_HostAddress = http://localhost:5029
+
+GET {{Misa.Fresher.ShiftManagementProject_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

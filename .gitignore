@@ -1,0 +1,32 @@
+﻿notepad .gitignore
+```
+
+**Paste nội dung này vào:**
+```
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Build results
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+[Bb]in/
+[Oo]bj/
+
+# .NET Core
+project.lock.json
+artifacts/
+
+# Visual Studio Code
+.vscode/
+
+# Others
+*.exe
+*.dll
+*.cache
+appsettings.Development.json
